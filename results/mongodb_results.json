@@ -6,11 +6,11 @@
     "method": "single",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 30.4352605342865,
-    "records_per_second": 1642.8313450339308,
-    "cpu_usage": 24.7,
-    "memory_usage": 4.79296875
+    "count": 5000,
+    "elapsed_time": 8.33424687385559,
+    "records_per_second": 599.9342322921734,
+    "cpu_usage": 31.1,
+    "memory_usage": 0.46484375
   },
   {
     "test_name": "product_single",
@@ -19,11 +19,11 @@
     "method": "single",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 31.444687843322754,
-    "records_per_second": 1590.0936987872642,
-    "cpu_usage": 26.2,
-    "memory_usage": 4.58203125
+    "count": 5000,
+    "elapsed_time": 8.758915662765503,
+    "records_per_second": 570.8469167313938,
+    "cpu_usage": 30.7,
+    "memory_usage": 0.4609375
   },
   {
     "test_name": "order_single",
@@ -32,11 +32,11 @@
     "method": "single",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 550.6062095165253,
-    "records_per_second": 1634.5620235381461,
-    "cpu_usage": 21.9,
-    "memory_usage": 82.734375
+    "count": 90000,
+    "elapsed_time": 120.07760095596313,
+    "records_per_second": 749.5153074635986,
+    "cpu_usage": 31.1,
+    "memory_usage": 8.2734375
   },
   {
     "test_name": "customer_batch_1",
@@ -45,11 +45,11 @@
     "method": "batch",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 31.49420976638794,
-    "records_per_second": 1587.593413864992,
-    "cpu_usage": 23.5,
-    "memory_usage": 0.1953125
+    "count": 5000,
+    "elapsed_time": 4.226406574249268,
+    "records_per_second": 1183.03809918906,
+    "cpu_usage": 34.8,
+    "memory_usage": 0.18359375
   },
   {
     "test_name": "product_batch_1",
@@ -58,11 +58,11 @@
     "method": "batch",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 31.5260009765625,
-    "records_per_second": 1585.9924649869706,
-    "cpu_usage": 26.1,
-    "memory_usage": -0.03125
+    "count": 5000,
+    "elapsed_time": 1.753328800201416,
+    "records_per_second": 2851.7183995526784,
+    "cpu_usage": 47.3,
+    "memory_usage": 0.0
   },
   {
     "test_name": "order_batch_1",
@@ -71,11 +71,11 @@
     "method": "batch",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 660.8113226890564,
-    "records_per_second": 1361.9621351789297,
-    "cpu_usage": 24.9,
-    "memory_usage": 0.0234375
+    "count": 90000,
+    "elapsed_time": 88.35548186302185,
+    "records_per_second": 1018.6125195890806,
+    "cpu_usage": 32.2,
+    "memory_usage": 0.0
   },
   {
     "test_name": "customer_batch_100",
@@ -84,11 +84,11 @@
     "method": "batch",
     "batch_size": 100,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 1.0701680183410645,
-    "records_per_second": 46721.63542833973,
-    "cpu_usage": 24.8,
-    "memory_usage": 0.05078125
+    "count": 5000,
+    "elapsed_time": 0.22252774238586426,
+    "records_per_second": 22469.10855424927,
+    "cpu_usage": 22.5,
+    "memory_usage": 0.0
   },
   {
     "test_name": "product_batch_100",
@@ -97,11 +97,11 @@
     "method": "batch",
     "batch_size": 100,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 1.0606176853179932,
-    "records_per_second": 47142.34044193696,
-    "cpu_usage": 26.5,
-    "memory_usage": 0.015625
+    "count": 5000,
+    "elapsed_time": 0.1467881202697754,
+    "records_per_second": 34062.70201437774,
+    "cpu_usage": 20.4,
+    "memory_usage": 0.0
   },
   {
     "test_name": "order_batch_100",
@@ -110,11 +110,11 @@
     "method": "batch",
     "batch_size": 100,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 25.63273000717163,
-    "records_per_second": 35111.359568340726,
-    "cpu_usage": 24.4,
-    "memory_usage": 0.03125
+    "count": 90000,
+    "elapsed_time": 5.579750061035156,
+    "records_per_second": 16129.754740896617,
+    "cpu_usage": 19.5,
+    "memory_usage": 0.0
   },
   {
     "test_name": "customer_batch_1000",
@@ -123,11 +123,11 @@
     "method": "batch",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.721301794052124,
-    "records_per_second": 69319.11221114585,
-    "cpu_usage": 30.3,
-    "memory_usage": 1.3046875
+    "count": 5000,
+    "elapsed_time": 0.11098217964172363,
+    "records_per_second": 45052.27790750881,
+    "cpu_usage": 18.0,
+    "memory_usage": 1.0390625
   },
   {
     "test_name": "product_batch_1000",
@@ -136,11 +136,11 @@
     "method": "batch",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.9404199123382568,
-    "records_per_second": 53167.738521912164,
-    "cpu_usage": 3.3,
-    "memory_usage": 0.0
+    "count": 5000,
+    "elapsed_time": 0.11577033996582031,
+    "records_per_second": 43188.95497306292,
+    "cpu_usage": 25.9,
+    "memory_usage": 0.62109375
   },
   {
     "test_name": "order_batch_1000",
@@ -149,11 +149,11 @@
     "method": "batch",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 22.096966981887817,
-    "records_per_second": 40729.571652874416,
-    "cpu_usage": 22.4,
-    "memory_usage": 0.01171875
+    "count": 90000,
+    "elapsed_time": 3.8645787239074707,
+    "records_per_second": 23288.43748045094,
+    "cpu_usage": 14.7,
+    "memory_usage": 0.21484375
   },
   {
     "test_name": "customer_batch_10000",
@@ -162,11 +162,11 @@
     "method": "batch",
     "batch_size": 10000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.6385636329650879,
-    "records_per_second": 78300.73217265983,
-    "cpu_usage": 31.8,
-    "memory_usage": 0.97265625
+    "count": 5000,
+    "elapsed_time": 0.3864731788635254,
+    "records_per_second": 12937.508405377961,
+    "cpu_usage": 33.6,
+    "memory_usage": 0.98046875
   },
   {
     "test_name": "product_batch_10000",
@@ -175,11 +175,11 @@
     "method": "batch",
     "batch_size": 10000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.8491525650024414,
-    "records_per_second": 58882.23395975521,
-    "cpu_usage": 25.8,
-    "memory_usage": 0.00390625
+    "count": 5000,
+    "elapsed_time": 0.19348526000976562,
+    "records_per_second": 25841.761794917293,
+    "cpu_usage": 46.5,
+    "memory_usage": 3.66015625
   },
   {
     "test_name": "order_batch_10000",
@@ -188,11 +188,11 @@
     "method": "batch",
     "batch_size": 10000,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 21.22022771835327,
-    "records_per_second": 42412.36295601081,
-    "cpu_usage": 31.4,
-    "memory_usage": 0.00390625
+    "count": 90000,
+    "elapsed_time": 3.68188738822937,
+    "records_per_second": 24443.984975673375,
+    "cpu_usage": 22.5,
+    "memory_usage": -5.46875
   },
   {
     "test_name": "customer_concurrent_1w_1b",
@@ -201,11 +201,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 36.893656492233276,
-    "records_per_second": 1355.246531623284,
-    "cpu_usage": 25.5,
-    "memory_usage": 0.01171875
+    "count": 5000,
+    "elapsed_time": 6.054091930389404,
+    "records_per_second": 825.8876900930039,
+    "cpu_usage": 32.0,
+    "memory_usage": 0.05078125
   },
   {
     "test_name": "product_concurrent_1w_1b",
@@ -214,11 +214,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 35.159910440444946,
-    "records_per_second": 1422.0741570059372,
-    "cpu_usage": 26.5,
-    "memory_usage": 0.0
+    "count": 5000,
+    "elapsed_time": 5.453071117401123,
+    "records_per_second": 916.914504203816,
+    "cpu_usage": 33.0,
+    "memory_usage": 0.01171875
   },
   {
     "test_name": "order_concurrent_1w_1b",
@@ -227,11 +227,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 678.3718249797821,
-    "records_per_second": 1326.706043587266,
-    "cpu_usage": 25.4,
-    "memory_usage": 0.0
+    "count": 90000,
+    "elapsed_time": 91.9078106880188,
+    "records_per_second": 979.2421267165762,
+    "cpu_usage": 31.7,
+    "memory_usage": 0.5625
   },
   {
     "test_name": "customer_concurrent_1w_1000b",
@@ -240,11 +240,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.7184953689575195,
-    "records_per_second": 69589.87094453521,
-    "cpu_usage": 32.4,
-    "memory_usage": -0.70703125
+    "count": 5000,
+    "elapsed_time": 0.09518957138061523,
+    "records_per_second": 52526.76241189819,
+    "cpu_usage": 20.6,
+    "memory_usage": 1.01171875
   },
   {
     "test_name": "product_concurrent_1w_1000b",
@@ -253,11 +253,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 50000,
-    "elapsed_time": 0.9633722305297852,
-    "records_per_second": 51901.01854244191,
-    "cpu_usage": 35.6,
-    "memory_usage": 0.2890625
+    "count": 5000,
+    "elapsed_time": 0.11360311508178711,
+    "records_per_second": 44012.87760815638,
+    "cpu_usage": 17.4,
+    "memory_usage": 0.625
   },
   {
     "test_name": "order_concurrent_1w_1000b",
@@ -266,11 +266,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 1,
-    "count": 900000,
-    "elapsed_time": 23.507829427719116,
-    "records_per_second": 38285.116997606354,
-    "cpu_usage": 22.0,
-    "memory_usage": 0.0625
+    "count": 90000,
+    "elapsed_time": 3.3347971439361572,
+    "records_per_second": 26988.148338693372,
+    "cpu_usage": 17.4,
+    "memory_usage": 0.21484375
   },
   {
     "test_name": "customer_concurrent_2w_1b",
@@ -279,11 +279,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 2,
-    "count": 50000,
-    "elapsed_time": 20.291281700134277,
-    "records_per_second": 2464.11245671431,
-    "cpu_usage": 56.2,
-    "memory_usage": 0.01953125
+    "count": 5000,
+    "elapsed_time": 3.6043033599853516,
+    "records_per_second": 1387.2306242336717,
+    "cpu_usage": 56.3,
+    "memory_usage": 0.0546875
   },
   {
     "test_name": "product_concurrent_2w_1b",
@@ -292,11 +292,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 2,
-    "count": 50000,
-    "elapsed_time": 20.871455669403076,
-    "records_per_second": 2395.6163284431805,
-    "cpu_usage": 55.5,
-    "memory_usage": 0.0
+    "count": 5000,
+    "elapsed_time": 3.5371971130371094,
+    "records_per_second": 1413.54859235054,
+    "cpu_usage": 57.1,
+    "memory_usage": 0.0078125
   },
   {
     "test_name": "order_concurrent_2w_1b",
@@ -305,11 +305,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 2,
-    "count": 900000,
-    "elapsed_time": 387.155464887619,
-    "records_per_second": 2324.647542457514,
-    "cpu_usage": 56.0,
-    "memory_usage": -10.609375
+    "count": 90000,
+    "elapsed_time": 60.81214141845703,
+    "records_per_second": 1479.9676166753798,
+    "cpu_usage": 54.8,
+    "memory_usage": 0.0
   },
   {
     "test_name": "customer_concurrent_2w_1000b",
@@ -318,11 +318,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 2,
-    "count": 50000,
-    "elapsed_time": 0.545753002166748,
-    "records_per_second": 91616.5367876861,
-    "cpu_usage": 56.8,
-    "memory_usage": 1.53515625
+    "count": 5000,
+    "elapsed_time": 0.06443452835083008,
+    "records_per_second": 77598.1469558718,
+    "cpu_usage": 15.5,
+    "memory_usage": 1.0234375
   },
   {
     "test_name": "product_concurrent_2w_1000b",
@@ -331,11 +331,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 2,
-    "count": 50000,
-    "elapsed_time": 0.6013545989990234,
-    "records_per_second": 83145.61838094665,
-    "cpu_usage": 62.0,
-    "memory_usage": 0.02734375
+    "count": 5000,
+    "elapsed_time": 0.08002376556396484,
+    "records_per_second": 62481.43866715925,
+    "cpu_usage": 37.3,
+    "memory_usage": 0.62109375
   },
   {
     "test_name": "order_concurrent_2w_1000b",
@@ -344,11 +344,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 2,
-    "count": 900000,
-    "elapsed_time": 13.958408832550049,
-    "records_per_second": 64477.26318928716,
-    "cpu_usage": 48.8,
-    "memory_usage": 0.0078125
+    "count": 90000,
+    "elapsed_time": 1.526512861251831,
+    "records_per_second": 58957.90483297643,
+    "cpu_usage": 26.2,
+    "memory_usage": 0.21484375
   },
   {
     "test_name": "customer_concurrent_4w_1b",
@@ -357,11 +357,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 4,
-    "count": 50000,
-    "elapsed_time": 11.465953826904297,
-    "records_per_second": 4360.73620693269,
-    "cpu_usage": 120.7,
-    "memory_usage": 0.04296875
+    "count": 5000,
+    "elapsed_time": 3.3852291107177734,
+    "records_per_second": 1477.0049046812803,
+    "cpu_usage": 80.0,
+    "memory_usage": 0.125
   },
   {
     "test_name": "product_concurrent_4w_1b",
@@ -370,11 +370,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 4,
-    "count": 50000,
-    "elapsed_time": 11.79178261756897,
-    "records_per_second": 4240.240989984274,
-    "cpu_usage": 116.6,
-    "memory_usage": 0.0
+    "count": 5000,
+    "elapsed_time": 3.245427370071411,
+    "records_per_second": 1540.6291467523988,
+    "cpu_usage": 81.9,
+    "memory_usage": 0.015625
   },
   {
     "test_name": "order_concurrent_4w_1b",
@@ -383,11 +383,11 @@
     "method": "concurrent",
     "batch_size": 1,
     "num_workers": 4,
-    "count": 900000,
-    "elapsed_time": 220.38757157325745,
-    "records_per_second": 4083.7148554941878,
-    "cpu_usage": 116.5,
-    "memory_usage": 0.03515625
+    "count": 90000,
+    "elapsed_time": 54.98403787612915,
+    "records_per_second": 1636.8386803958742,
+    "cpu_usage": 80.1,
+    "memory_usage": 0.0
   },
   {
     "test_name": "customer_concurrent_4w_1000b",
@@ -396,11 +396,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 4,
-    "count": 50000,
-    "elapsed_time": 0.27899837493896484,
-    "records_per_second": 179212.51337373655,
-    "cpu_usage": 83.6,
-    "memory_usage": -1.2109375
+    "count": 5000,
+    "elapsed_time": 0.05620884895324707,
+    "records_per_second": 88953.96531174048,
+    "cpu_usage": 53.0,
+    "memory_usage": 2.01171875
   },
   {
     "test_name": "product_concurrent_4w_1000b",
@@ -409,11 +409,11 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 4,
-    "count": 50000,
-    "elapsed_time": 0.35398364067077637,
-    "records_per_second": 141249.46538561274,
-    "cpu_usage": 101.2,
-    "memory_usage": -0.625
+    "count": 5000,
+    "elapsed_time": 0.07127714157104492,
+    "records_per_second": 70148.71654212297,
+    "cpu_usage": 41.9,
+    "memory_usage": 1.24609375
   },
   {
     "test_name": "order_concurrent_4w_1000b",
@@ -422,88 +422,10 @@
     "method": "concurrent",
     "batch_size": 1000,
     "num_workers": 4,
-    "count": 900000,
-    "elapsed_time": 8.298701524734497,
-    "records_per_second": 108450.70127146113,
-    "cpu_usage": 91.5,
-    "memory_usage": 1.66796875
-  },
-  {
-    "test_name": "customer_concurrent_8w_1b",
-    "database": "mongodb",
-    "entity": "customers",
-    "method": "concurrent",
-    "batch_size": 1,
-    "num_workers": 8,
-    "count": 50000,
-    "elapsed_time": 12.229103803634644,
-    "records_per_second": 4088.6070478148504,
-    "cpu_usage": 149.7,
-    "memory_usage": 0.32421875
-  },
-  {
-    "test_name": "product_concurrent_8w_1b",
-    "database": "mongodb",
-    "entity": "products",
-    "method": "concurrent",
-    "batch_size": 1,
-    "num_workers": 8,
-    "count": 50000,
-    "elapsed_time": 12.7420015335083,
-    "records_per_second": 3924.0302921414986,
-    "cpu_usage": 149.6,
-    "memory_usage": 0.046875
-  },
-  {
-    "test_name": "order_concurrent_8w_1b",
-    "database": "mongodb",
-    "entity": "orders",
-    "method": "concurrent",
-    "batch_size": 1,
-    "num_workers": 8,
-    "count": 900000,
-    "elapsed_time": 237.27832889556885,
-    "records_per_second": 3793.0139013921867,
-    "cpu_usage": 150.5,
-    "memory_usage": -1.57421875
-  },
-  {
-    "test_name": "customer_concurrent_8w_1000b",
-    "database": "mongodb",
-    "entity": "customers",
-    "method": "concurrent",
-    "batch_size": 1000,
-    "num_workers": 8,
-    "count": 50000,
-    "elapsed_time": 0.2752418518066406,
-    "records_per_second": 181658.42030130417,
-    "cpu_usage": 100.9,
-    "memory_usage": -0.27734375
-  },
-  {
-    "test_name": "product_concurrent_8w_1000b",
-    "database": "mongodb",
-    "entity": "products",
-    "method": "concurrent",
-    "batch_size": 1000,
-    "num_workers": 8,
-    "count": 50000,
-    "elapsed_time": 0.31762266159057617,
-    "records_per_second": 157419.49818571602,
-    "cpu_usage": 88.1,
-    "memory_usage": 0.875
-  },
-  {
-    "test_name": "order_concurrent_8w_1000b",
-    "database": "mongodb",
-    "entity": "orders",
-    "method": "concurrent",
-    "batch_size": 1000,
-    "num_workers": 8,
-    "count": 900000,
-    "elapsed_time": 8.14400029182434,
-    "records_per_second": 110510.80154104349,
-    "cpu_usage": 100.6,
-    "memory_usage": -0.46484375
+    "count": 90000,
+    "elapsed_time": 1.424717664718628,
+    "records_per_second": 63170.41069170318,
+    "cpu_usage": 37.1,
+    "memory_usage": 0.4609375
   }
 ]
